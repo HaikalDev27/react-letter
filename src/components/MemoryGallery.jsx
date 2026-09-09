@@ -5,10 +5,10 @@ import Memory2 from "../assets/Memory (2).jpeg";
 import Memory3 from "../assets/Memory (7).jpeg";
 import Memory4 from "../assets/Memory (4).jpeg";
 import Memory5 from "../assets/Memory (9).jpeg";
-import Memory6 from "../assets/Memory (3).jpeg";
-import Memory7 from "../assets/Memory (5).jpeg";
+import Memory6 from "../assets/Memory (5).jpeg";
+import Memory7 from "../assets/Memory (5).jpg";
 import Memory8 from "../assets/Memory (6).jpeg";
-import Memory9 from "../assets/Memory (8).jpeg";
+import Memory9 from "../assets/Memory (8).jpg";
 import LittleThings from "./LittleThings";
 
 const memories = [
@@ -17,72 +17,72 @@ const memories = [
     image: Memory1,
     caption: "Our first photo together.",
     rotate: "-6deg",
-    x: "0%",
-    y: "2%",
+    x: "-9%",
+    y: "15%",
   },
   {
     id: 2,
     image: Memory9,
-    caption: "a moment of pure joy. Our first date.",
+    caption: "Our little moments together in each others homes.",
     rotate: "2deg",
-    x: "-40%",
-    y: "2%",
+    x: "-49%",
+    y: "14%",
   },
   {
     id: 3,
     image: Memory2,
     caption: "this one still makes me smile.",
     rotate: "5deg",
-    x: "27%",
-    y: "18%",
+    x: "18%",
+    y: "26%",
   },
   {
     id: 4,
     image: Memory3,
     caption: "somewhere between all the chaos.",
     rotate: "-3deg",
-    x: "5%",
-    y: "42%",
+    x: "-4%",
+    y: "46%",
   },
   {
     id: 5,
     image: Memory4,
     caption: "The room we used to watch movies together.",
     rotate: "7deg",
-    x: "-20%",
+    x: "-29%",
     y: "58%",
   },
   {
     id: 6,
     image: Memory7,
-    caption: "a moment of pure joy. Our first date.",
+    caption: "Our first year anniversary.",
     rotate: "2deg",
-    x: "-45%",
-    y: "42%",
+    x: "-54%",
+    y: "46%",
   },
   {
     id: 7,
     image: Memory6,
-    caption: "a moment of pure joy. Our first date.",
+    caption: "The first gift i gave you.",
     rotate: "2deg",
-    x: "-66%",
-    y: "18%",
+    x: "-75%",
+    y: "26%",
   },
   {
     id: 8,
     image: Memory5,
     caption: "a moment of pure joy. Our first date.",
     rotate: "2deg",
-    x: "-5%",
-    y: "30%",
+    x: "-13%",
+    y: "35%",
   },
   {
     id: 9,
     image: Memory8,
-    caption: "a moment of pure joy. Our first date.",
+    caption: "Our unexpected meet.",
     rotate: "2deg",
-    x: "-35%",
-    y: "30%",
+    x: "-45%",
+    y: "35%",
   },
 ];
 
@@ -128,7 +128,7 @@ export default function MemoryGallery() {
             }}
             animate={{
               opacity: 1,
-              scale: 0.8,
+              scale: 0.6,
               y: 0,
             }}
             transition={{
