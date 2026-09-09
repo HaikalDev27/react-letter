@@ -5,6 +5,10 @@ import Memory2 from "../assets/Memory (2).jpeg";
 import Memory3 from "../assets/Memory (7).jpeg";
 import Memory4 from "../assets/Memory (4).jpeg";
 import Memory5 from "../assets/Memory (9).jpeg";
+import Memory6 from "../assets/Memory (3).jpeg";
+import Memory7 from "../assets/Memory (5).jpeg";
+import Memory8 from "../assets/Memory (6).jpeg";
+import Memory9 from "../assets/Memory (8).jpeg";
 import LittleThings from "./LittleThings";
 
 const memories = [
@@ -13,41 +17,73 @@ const memories = [
     image: Memory1,
     caption: "Our first photo together.",
     rotate: "-6deg",
-    x: "-15%",
-    y: "5%",
+    x: "0%",
+    y: "2%",
   },
   {
     id: 2,
-    image: Memory2,
-    caption: "this one still makes me smile.",
-    rotate: "5deg",
-    x: "20%",
-    y: "18%",
+    image: Memory9,
+    caption: "a moment of pure joy. Our first date.",
+    rotate: "2deg",
+    x: "-40%",
+    y: "2%",
   },
   {
     id: 3,
-    image: Memory3,
-    caption: "somewhere between all the chaos.",
-    rotate: "-3deg",
-    x: "-5%",
-    y: "42%",
+    image: Memory2,
+    caption: "this one still makes me smile.",
+    rotate: "5deg",
+    x: "27%",
+    y: "18%",
   },
   {
     id: 4,
-    image: Memory4,
-    caption: "The room we used to watch movies together.",
-    rotate: "7deg",
-    x: "-35%",
-    y: "58%",
+    image: Memory3,
+    caption: "somewhere between all the chaos.",
+    rotate: "-3deg",
+    x: "5%",
+    y: "42%",
   },
   {
     id: 5,
+    image: Memory4,
+    caption: "The room we used to watch movies together.",
+    rotate: "7deg",
+    x: "-20%",
+    y: "58%",
+  },
+  {
+    id: 6,
+    image: Memory7,
+    caption: "a moment of pure joy. Our first date.",
+    rotate: "2deg",
+    x: "-45%",
+    y: "42%",
+  },
+  {
+    id: 7,
+    image: Memory6,
+    caption: "a moment of pure joy. Our first date.",
+    rotate: "2deg",
+    x: "-66%",
+    y: "18%",
+  },
+  {
+    id: 8,
     image: Memory5,
     caption: "a moment of pure joy. Our first date.",
     rotate: "2deg",
-    x: "-25%",
+    x: "-5%",
     y: "30%",
-  }
+  },
+  {
+    id: 9,
+    image: Memory8,
+    caption: "a moment of pure joy. Our first date.",
+    rotate: "2deg",
+    x: "-35%",
+    y: "30%",
+  },
 ];
 
 export default function MemoryGallery() {
@@ -87,12 +123,12 @@ export default function MemoryGallery() {
             }}
             initial={{
               opacity: 0,
-              scale: 0.7,
+              scale: 0.2,
               y: 80,
             }}
             animate={{
               opacity: 1,
-              scale: 1,
+              scale: 0.8,
               y: 0,
             }}
             transition={{
@@ -100,7 +136,7 @@ export default function MemoryGallery() {
               delay: index * 0.2,
             }}
             whileHover={{
-              scale: 1.05,
+              scale: 0.9,
               zIndex: 20,
             }}
             whileTap={{
