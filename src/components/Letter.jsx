@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import NoExpectations from "./NoExpectation";
 
 const paragraphs = [
   "I don't really know where to start, so maybe I'll just start with the thing I've been wanting to say.",
@@ -13,6 +14,7 @@ const paragraphs = [
 
 export default function Letter() {
   return (
+    <>
     <section className="letter-section">
       <motion.div
         className="letter-intro"
@@ -106,5 +108,7 @@ export default function Letter() {
         </div>
       </motion.article>
     </section>
+    <NoExpectations />
+  </>
   );
 }

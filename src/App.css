@@ -536,3 +536,181 @@
     font-size: 1.08rem;
   }
 }
+
+/* =========================
+   NO EXPECTATIONS
+========================= */
+
+.no-expectations {
+  position: relative;
+
+  min-height: 100svh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 100px 28px;
+
+  background: #080808;
+
+  text-align: center;
+}
+
+.expectation-content {
+  width: 100%;
+  max-width: 500px;
+}
+
+.expectation-content h2 {
+  font-family: "Playfair Display", serif;
+
+  font-size: clamp(2.6rem, 11vw, 5rem);
+
+  font-weight: 400;
+
+  line-height: 0.95;
+
+  letter-spacing: -0.05em;
+}
+
+.expectation-divider {
+  width: 35px;
+  height: 1px;
+
+  margin: 45px auto;
+
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.expectation-text {
+  max-width: 360px;
+
+  margin: 0 auto 22px;
+
+  font-family: "Playfair Display", serif;
+
+  font-size: 1rem;
+
+  line-height: 1.8;
+
+  opacity: 0.45;
+}
+
+.expectation-heart {
+  margin-top: 60px;
+
+  font-family: "Playfair Display", serif;
+
+  font-size: 2rem;
+
+  opacity: 0.35;
+}
+
+/* =========================
+   FINAL MOMENT
+========================= */
+
+.final-moment {
+  position: relative;
+
+  min-height: 100svh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 60px 28px;
+
+  background:
+    radial-gradient(
+      circle at center,
+      rgba(255, 255, 255, 0.045),
+      transparent 45%
+    );
+
+  text-align: center;
+}
+
+.final-content {
+  width: 100%;
+  max-width: 500px;
+}
+
+.final-symbol {
+  font-family: "Playfair Display", serif;
+
+  font-size: 2.2rem;
+
+  opacity: 0.35;
+
+  margin-bottom: 35px;
+}
+
+.final-small {
+  font-size: 0.65rem;
+
+  letter-spacing: 0.2em;
+
+  text-transform: uppercase;
+
+  opacity: 0.3;
+
+  margin-bottom: 30px;
+}
+
+.final-content h2 {
+  font-family: "Playfair Display", serif;
+
+  font-size: clamp(2.8rem, 12vw, 5rem);
+
+  font-weight: 400;
+
+  line-height: 0.95;
+
+  letter-spacing: -0.05em;
+}
+
+.final-note {
+  margin-top: 40px;
+
+  font-family: "Playfair Display", serif;
+
+  font-size: 1rem;
+
+  font-style: italic;
+
+  opacity: 0.4;
+}
+
+.final-signature {
+  margin-top: 65px;
+
+  font-family: "Playfair Display", serif;
+
+  font-size: 1.4rem;
+
+  font-style: italic;
+
+  opacity: 0.55;
+}
+
+.final-footer {
+  position: absolute;
+
+  bottom: 25px;
+
+  left: 0;
+
+  width: 100%;
+
+  text-align: center;
+
+  font-size: 0.55rem;
+
+  letter-spacing: 0.15em;
+
+  text-transform: uppercase;
+
+  opacity: 0.18;
+}
