@@ -25,6 +25,9 @@ export default function NoExpectations() {
           <p className="expectation-text">
             I didn't make this because I expect
             everything to suddenly be okay.
+            <br />
+            I know sorry won't fix everything.
+            And healing takes time.
           </p>
 
           <p className="expectation-text">

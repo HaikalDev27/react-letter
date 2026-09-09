@@ -19,13 +19,13 @@ const things = [
     number: "03",
     title: "something i noticed",
     front: "tap me",
-    back: "I noticed more about you than I probably ever told you.",
+    back: "Your mood swings that I always noticed on your period cycle.",
   },
   {
     number: "04",
     title: "something i miss",
     front: "tap me",
-    back: "The little conversations. The stupid jokes. Just having you around.",
+    back: "The little conversations. The stupid jokes. The late night video calls.",
   },
 ];
 

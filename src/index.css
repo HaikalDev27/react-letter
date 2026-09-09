@@ -11,7 +11,7 @@ html {
 }
 
 body {
-  background: #0c0b0b;
+  background: linear-gradient(to bottom right, #0c0b0b, #2c2a29);
   color: #f4f0eb;
   font-family: "DM Sans", sans-serif;
 }
