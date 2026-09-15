@@ -714,3 +714,182 @@
 
   opacity: 0.18;
 }
+
+/* =========================
+   MUSIC INTRO
+========================= */
+
+.music-intro {
+  position: relative;
+
+  min-height: 100svh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 32px;
+
+  background: #0c0b0b;
+
+  overflow: hidden;
+}
+
+.music-intro-content {
+  width: 100%;
+  max-width: 500px;
+
+  text-align: center;
+}
+
+.music-symbol {
+  margin-bottom: 32px;
+
+  font-size: 1.5rem;
+
+  opacity: 0.3;
+
+  animation: musicFloat 4s ease-in-out infinite;
+}
+
+.music-intro h2 {
+  font-family: "Playfair Display", serif;
+
+  font-size: clamp(
+    3rem,
+    13vw,
+    5.5rem
+  );
+
+  font-weight: 400;
+
+  line-height: 0.9;
+
+  letter-spacing: -0.05em;
+}
+
+.music-description {
+  margin-top: 28px;
+
+  font-family: "Playfair Display", serif;
+
+  font-size: 0.95rem;
+
+  font-style: italic;
+
+  opacity: 0.35;
+}
+
+@keyframes musicFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.lyrics-overlay {
+  position: fixed;
+  inset: 0;
+
+  z-index: 900;
+
+  pointer-events: none;
+
+  overflow: hidden;
+}
+
+.lyrics-gradient {
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    to bottom,
+    transparent 48%,
+    rgba(0, 0, 0, 0.08) 58%,
+    rgba(0, 0, 0, 0.35) 72%,
+    rgba(0, 0, 0, 0.75) 88%,
+    rgba(0, 0, 0, 0.94) 100%
+  );
+}
+
+.lyrics-viewport {
+  position: absolute;
+
+  inset: 0;
+
+  overflow: hidden;
+}
+
+.lyrics-track {
+  position: absolute;
+
+  left: 0;
+  top: 0;
+
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+
+  gap: 18px;
+
+  padding-top: 40vh;
+  padding-bottom: 30vh;
+}
+
+.lyric-line {
+  width: min(82%, 520px);
+
+  text-align: center;
+
+  font-family: "Playfair Display", serif;
+
+  font-size: clamp(
+    0.9rem,
+    4vw,
+    1.25rem
+  );
+
+  line-height: 1.45;
+
+  font-style: italic;
+
+  color: rgba(
+    255,
+    255,
+    255,
+    0.25
+  );
+
+  text-shadow:
+    0 2px 15px rgba(0, 0, 0, 0.7);
+}
+
+.lyric-line.active {
+  color: rgba(
+    255,
+    255,
+    255,
+    0.95
+  );
+
+  text-shadow:
+    0 2px 25px rgba(0, 0, 0, 0.9);
+}
+
+@media (max-width: 600px) {
+  .lyric-line {
+    width: 82%;
+    font-size: 0.92rem;
+  }
+
+  .lyrics-track {
+    gap: 15px;
+  }
+}

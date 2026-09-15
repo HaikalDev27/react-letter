@@ -1,15 +1,6 @@
 import { motion } from "framer-motion";
-import { useState } from "react";
-import MemoryGallery from "./MemoryGallery";
-import LittleThings from "./LittleThings";
 
-export default function Intro() {
-  const [started, setStarted] = useState(false);
-
-  if (started) {
-    return <MemoryGallery />;
-  }
-
+export default function Intro({ onStart }) {
   return (
     <section className="intro">
       <motion.div
@@ -32,7 +23,7 @@ export default function Intro() {
 
         <button
           className="start-button"
-          onClick={() => setStarted(true)}
+          onClick={onStart}
         >
           okay, i'll stay
           <span>→</span>

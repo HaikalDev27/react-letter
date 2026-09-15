@@ -5,6 +5,10 @@ import Letter from "./Letter";
 export default function TheShift() {
   const [revealed, setRevealed] = useState(false);
 
+  const handleReveal = () => { setRevealed(true); 
+    // window.dispatchEvent( new CustomEvent("fade-music") ); 
+  };
+
   return (
     <>
     <section className={`the-shift ${revealed ? "revealed" : ""}`}>
@@ -42,7 +46,7 @@ export default function TheShift() {
 
           <motion.button
             className="shift-button"
-            onClick={() => setRevealed(true)}
+            onClick={handleReveal}
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
             viewport={{ once: true }}
