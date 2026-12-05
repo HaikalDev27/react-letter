@@ -2,14 +2,15 @@ import { motion } from "framer-motion";
 import NoExpectations from "./NoExpectation";
 
 const paragraphs = [
-  "I don't really know where to start, so maybe I'll just start with the thing I've been wanting to say.",
+  "Aku ga tau harus mulai dari mana.. tapi mungkin aku bakal mulai dari hal yang paling pengen aku ucapin...",
   "I'm sorry.",
   "I'm sorry for the times when I made you feel like you weren't important to me. I'm sorry for the moments when I didn't realize how much my actions were affecting you.",
-  "I know saying sorry doesn't erase what happened. And I don't want to pretend that a few words can suddenly make everything okay.",
-  "I just want you to know that I've thought about it. A lot.",
-  "There are things I wish I had handled differently. Things I wish I had noticed sooner. And if I could go back, there are moments where I would choose differently.",
+  "And yeah i know, minta maaf doang ga akan menghapus semua luka yang pernah aku kasih ke kamu secara tiba tiba. Dan aku juga tau, aku ga bisa sekedar minta maaf doang..",
+  "Tapi aku cuma mau kamu tau, selama ini... dari semenjak kamu minta putus hari itu, i've thought about it. A lot",
+  "There are things I wish I had handled differently. Things I wish I had noticed sooner. And if I could go back, there are moments where I would definitely choose differently.",
   "You deserved better from me in those moments.",
   "I can't change the past. But I can take responsibility for it.",
+  "Aku gatau kapan surat ini bakal sampai ke kamu, tapi semoga... kapanpun kamu baca pesan ini, aku cuma mau kamu tau kalo aku benar benar menyesal sama apa yang pernah aku lakuin ke kamu"
 ];
 
 export default function Letter() {
@@ -60,7 +61,7 @@ export default function Letter() {
 
         <div className="letter-body">
           <p className="letter-greeting">
-            hey you,
+            hi sal,
           </p>
 
           {paragraphs.map((paragraph, index) => (
@@ -102,8 +103,8 @@ export default function Letter() {
               duration: 1,
             }}
           >
-            <p>always,</p>
-            <span>— me</span>
+            <p>i love you, Salzabila Putri</p>
+            <span>- Haikal</span>
           </motion.div>
         </div>
       </motion.article>
